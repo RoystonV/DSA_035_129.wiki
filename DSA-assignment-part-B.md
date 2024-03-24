@@ -133,7 +133,7 @@ CODE
 
 OUTPUT
 
-12345
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/e41e64df-00f4-4a84-97bc-44cf5f64823a)
 
 6.Reverse the digits of a given number. 
 CODE
@@ -161,7 +161,7 @@ CODE
           }
 OUTPUT
 
-12345
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/4bfccb03-ffc6-4e5f-add6-f71c7d7e21dc)
 
 
 7.Check if a given number or string is a palindrome. 
@@ -223,8 +223,7 @@ code
 
 OUTput
 
-1234
-
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/89e9f78f-fc99-462f-a9a7-93672cf45ad3)
 
 8.Calculate the area of shapes like rectangle, triangle, and circle.
 code
@@ -264,7 +263,7 @@ code
 
 output
 
-1234
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/a1f51eea-9143-4976-a151-5df63f4b9f7a)
 
 
 9.Implement a basic calculator with arithmetic operations. 
@@ -326,7 +325,7 @@ code
 
 output
 
-1234
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/e2571fab-8cc7-4a65-8452-cd729e71b116)
 
 
 10.Perform operations like finding the largest/smallest element, sum, and average of an array. 
@@ -398,7 +397,7 @@ code
 
 output
 
-12345
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/f64f8742-1a5f-4cb3-8183-c8858723c33f)
 
 
 11.Manipulate strings such as concatenation, copying, and comparison
@@ -434,7 +433,7 @@ code
 
 output
 
-1234
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/7d3d9e5e-6cf8-4b38-9322-678d94332390)
 
 
 12.Search for an element in an array using linear search. 
@@ -476,7 +475,7 @@ code
 
 output
 
-1234
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/fc485071-ccae-4beb-ba0c-5a0f2d89c10c)
 
 
 13.Search for an element in a sorted array using binary search. 
@@ -525,7 +524,7 @@ code
 
 output
 
-12345
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/7b05201b-7c5d-41e6-91af-80d39c3ee66c)
 
 
 14.Sort an array using the selection sort algorithm.
@@ -570,7 +569,7 @@ code
 
 output
 
-12345
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/8262df45-bd7c-4ec9-8cf8-7bf736404cf7)
 
 
 15.Sort an array using the bubble sort algorithm. 
@@ -613,7 +612,7 @@ code
 
 output
 
-1234
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/7a71a4e0-432e-4454-a792-e86165da9edc)
 
 
 16.Perform matrix addition, subtraction, multiplication, and transpose
@@ -725,8 +724,5 @@ code
 
 output
 
-1234
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/bb28d4ad-5de5-4267-b924-b520a7761523)
 
-
-
-1
