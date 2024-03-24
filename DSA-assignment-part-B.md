@@ -105,42 +105,10 @@ CODE
 
 OUTPUT
 
-![4](https://github.com/RoystonV/DSA_035_129/assets/52060176/d36213cc-d175-43df-a9e4-ab277fc7c10e)
+![image](https://github.com/RoystonV/DSA_035_129/assets/52060176/fea9ace4-cc3f-4c4b-934d-1e5b3725c58b)
 
 
-5.Calculate the sum of digits of a given number.
-CODE
-
-          #include <stdio.h>
-          void fibonacciSeries(int limit) {
-                    int first = 0, second = 1, next;
-
-                    printf("Fibonacci series up to %d: %d, %d", limit, first, second);
-
-                    next = first + second;
-                    while (next <= limit) {
-                              printf(", %d", next);
-                              first = second;
-                              second = next;
-                              next = first + second;
-                    }
-                    printf("\n");
-          }
-          int main() {
-                    int limit;
-                    printf("Enter the limit for Fibonacci series: ");
-                    scanf("%d", &limit);
-
-                    fibonacciSeries(limit);
-
-                    return 0;
-          }
-
-OUTPUT
-
-12345
-
-6.Calculate the sum of digits of a given number. 
+5.Calculate the sum of digits of a given number. 
 CODE
 
           #include <stdio.h>
@@ -167,7 +135,7 @@ OUTPUT
 
 12345
 
-7.Reverse the digits of a given number. 
+6.Reverse the digits of a given number. 
 CODE
 
           #include <stdio.h>
@@ -196,7 +164,7 @@ OUTPUT
 12345
 
 
-8.Check if a given number or string is a palindrome. 
+7.Check if a given number or string is a palindrome. 
 code
 
           #include <stdio.h>
@@ -258,7 +226,7 @@ OUTput
 1234
 
 
-9.Calculate the area of shapes like rectangle, triangle, and circle.
+8.Calculate the area of shapes like rectangle, triangle, and circle.
 code
           
           #include <stdio.h>
@@ -299,7 +267,7 @@ output
 1234
 
 
-10.Implement a basic calculator with arithmetic operations. 
+9.Implement a basic calculator with arithmetic operations. 
 code
 
           #include <stdio.h>
@@ -361,7 +329,7 @@ output
 1234
 
 
-11.Perform operations like finding the largest/smallest element, sum, and average of an array. 
+10.Perform operations like finding the largest/smallest element, sum, and average of an array. 
 code
 
           #include <stdio.h>
@@ -433,7 +401,7 @@ output
 12345
 
 
-12.Manipulate strings such as concatenation, copying, and comparison
+11.Manipulate strings such as concatenation, copying, and comparison
 code
 
           #include <stdio.h>
@@ -469,7 +437,7 @@ output
 1234
 
 
-13.Search for an element in an array using linear search. 
+12.Search for an element in an array using linear search. 
 code
 
           #include <stdio.h>
@@ -511,7 +479,7 @@ output
 1234
 
 
-14.Search for an element in a sorted array using binary search. 
+13.Search for an element in a sorted array using binary search. 
 code
 
           #include <stdio.h>
@@ -560,7 +528,7 @@ output
 12345
 
 
-15.Sort an array using the selection sort algorithm.
+14.Sort an array using the selection sort algorithm.
 code
 
           #include <stdio.h>
@@ -605,7 +573,7 @@ output
 12345
 
 
-16.Sort an array using the bubble sort algorithm. 
+15.Sort an array using the bubble sort algorithm. 
 code
 
           #include <stdio.h>
@@ -648,7 +616,7 @@ output
 1234
 
 
-17.Perform matrix addition, subtraction, multiplication, and transpose
+16.Perform matrix addition, subtraction, multiplication, and transpose
 code
 
           #include <stdio.h>
