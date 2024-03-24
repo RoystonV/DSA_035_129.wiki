@@ -1,4 +1,4 @@
-The following contain code from PART B of assignment 1 of my Data Structure and Algorithms 
+The following contain code from PART B of assignment 1 of my Data Structure and Algorithms Course
 
 1. Print "Hello, World!" to the console. 
 Code 
