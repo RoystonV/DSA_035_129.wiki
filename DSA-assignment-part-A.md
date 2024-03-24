@@ -1,3 +1,7 @@
+DOC:
+[DSA ASSIGNMENT PART A.pdf](https://github.com/RoystonV/DSA_035_129/files/14736412/DSA.ASSIGNMENT.PART.A.pdf)
+
+
 Variables and Data Types
 Difference between Variable and Data Type:
 
